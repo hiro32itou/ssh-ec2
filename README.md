@@ -14,3 +14,6 @@ $ ln -s ~/ssh-ec2/ssh-ec2.sh /usr/local/bin/ssh-ec2
 ```
 $ brew install peco
 ```
+
+## License
+[MIT](LICENSE)
